@@ -1,4 +1,5 @@
 name: world-heritage
+# Builds data/heritage.json and data/world-heritage.json; the site ships with an empty world layer until this first runs.
 on:
   schedule: [{ cron: '43 4 * * 1' }]   # UTC, weekly
   push:
