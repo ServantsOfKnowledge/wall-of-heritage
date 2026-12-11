@@ -18,8 +18,8 @@ KINDS = [('rockcut', r'cave|rock[- ]cut|rock art|rock shelter|petroglyph|pictogr
          ('fort', r'fort|castle|citadel|palace|mahal|qila|kila|gadh|garh\b|durg|city wall|fortif|bastion|gate|darwaza|haveli|baradari'),
          ('sacred', r'temple|mandir|devalay|church|cathedral|basilica|chapel|mosque|masjid|dargah|idgah|shrine|stupa|vihara|chaitya|monaster|abbey|convent|synagogue|pagoda|gurdwara|math\b|kovil|koil|gudi|deul|religious|sacred|jain|buddh|shiva|vishnu'),
          ('ancient', r'archaeolog|excavat|ruin|ancient|mound|tila|tell\b|prehistor|megalith|dolmen|menhir|inscription|edict|harappa|settlement|site of'),
-         ('landscape', r'stepwell|baoli|baori|vav\b|tank|kund|pond|lake|canal|dam\b|bridge|garden|bagh|park|observator|railway|cultural landscape|terrace|mine|industrial'),
          ('nature', r'national park|nature|natural|forest|reserve|mountain|volcan|reef|island|glacier|desert|wetland|river|waterfall|canyon|geolog'),
+         ('landscape', r'stepwell|baoli|baori|vav\b|tank|kund|pond|lake|canal|dam\b|bridge|garden|bagh|park|observator|railway|cultural landscape|terrace|mine|industrial'),
          ('town', r'town|city|village|historic (center|centre|district)|old city|street|square|quarter|building|house|station|bazaar|market|school|universit')]
 OTHER = 'site'
 
