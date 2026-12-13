@@ -47,7 +47,7 @@ def main(out):
     seen = {}
     for name, where in LISTS.items():
         rows = sparql(f'''SELECT ?a ?aLabel ?coord ?countryLabel (GROUP_CONCAT(DISTINCT ?cl; separator=" | ") AS ?classes) WHERE {{
-          {where} ?a wdt:P625 ?coord . FILTER NOT EXISTS {{ ?a wdt:P576 [] }}
+          {where} . ?a wdt:P625 ?coord . FILTER NOT EXISTS {{ ?a wdt:P576 [] }}
           OPTIONAL {{ ?a wdt:P17 ?country }} OPTIONAL {{ ?a wdt:P31 ?c . ?c rdfs:label ?cl . FILTER(LANG(?cl) = "en") }}
           SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en,mul,hi,fr,es,de,it,pt,zh,ja". ?a rdfs:label ?aLabel . ?country rdfs:label ?countryLabel }}
         }} GROUP BY ?a ?aLabel ?coord ?countryLabel''')
